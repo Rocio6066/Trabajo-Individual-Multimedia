@@ -1,0 +1,11 @@
+Paso 1: Instalar el Entorno y Editor basico
+- Python (Version 3.10 o superior)
+- Visual Studio Code
+Paso 2: Instalar las Librerias utilizadas
+- pip install pygame
+- pip install numpy pillow
+Paso 3: Visualizar y correr los proyectos
+- Abre VS Code y ver a Archivo > Abrir carpeta (selecciona Inciso A, B o C)
+- Abre el archivo con terminacion .py
+- Haz clic en el botón de Play
+Nota: Para los incisos A y B se generará una imagen con el resultado en la misma carpeta, para el inciso C se abre una ventana que reproduce el video automaticamente.
